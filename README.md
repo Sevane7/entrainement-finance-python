@@ -49,6 +49,6 @@ Exercices pour préparer les entretiens et tests techniques (stage trading, stru
 | 30 | [Croisement de moyennes mobiles](exercice_30_ma_crossover/enonce.md) | H. Backtest | ★★ | 40 min | [ ] |
 | 31 | [Coûts de transaction et turnover](exercice_31_transaction_costs/enonce.md) | H. Backtest | ★★★ | 45 min | [ ] |
 | 32 | [Pairs trading, z-score](exercice_32_pairs_trading/enonce.md) | H. Backtest | ★★★ | 60 min | [ ] |
-| 33 | Ridge / Lasso avec `TimeSeriesSplit` | I. scikit-learn | | | [ ] |
-| 34 | Classification de direction, Pipeline | I. scikit-learn | | | [ ] |
-| 35 | PCA sur rendements / courbe de taux | I. scikit-learn | | | [ ] |
+| 33 | [Ridge / Lasso avec `TimeSeriesSplit`](exercice_33_ridge_lasso/enonce.md) | I. scikit-learn | ★★ | 45 min | [ ] |
+| 34 | [Classification de direction, Pipeline](exercice_34_direction_classifier/enonce.md) | I. scikit-learn | ★★ | 45 min | [ ] |
+| 35 | [PCA sur la courbe des taux](exercice_35_pca_yield_curve/enonce.md) | I. scikit-learn | ★★ | 40 min | [ ] |
