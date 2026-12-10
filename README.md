@@ -41,14 +41,14 @@ Exercices pour préparer les entretiens et tests techniques (stage trading, stru
 | 22 | [Volatilité implicite](exercice_22_implied_vol/enonce.md) | F. Pricing | ★★★ | 45 min | [ ] |
 | 23 | [Arbre CRR européen et américain](exercice_23_crr_tree/enonce.md) | F. Pricing | ★★★ | 45 min | [ ] |
 | 24 | [Convergence CRR → Black-Scholes](exercice_24_crr_convergence/enonce.md) | F. Pricing | ★★★ | 40 min | [ ] |
-| 25 | Delta-hedging simulé | F. Pricing | | | [ ] |
-| 26 | Carnet d'ordres et moteur d'appariement | G. Microstructure | | | [ ] |
-| 27 | VWAP, TWAP, spread, déséquilibre | G. Microstructure | | | [ ] |
-| 28 | Métriques de performance | H. Backtest | | | [ ] |
-| 29 | VaR et Expected Shortfall | H. Backtest | | | [ ] |
-| 30 | Croisement de moyennes mobiles | H. Backtest | | | [ ] |
-| 31 | Coûts de transaction et turnover | H. Backtest | | | [ ] |
-| 32 | Pairs trading, z-score | H. Backtest | | | [ ] |
+| 25 | [Delta-hedging simulé](exercice_25_delta_hedging/enonce.md) | F. Pricing | ★★★ | 50 min | [ ] |
+| 26 | [Carnet d'ordres et moteur d'appariement](exercice_26_order_book/enonce.md) | G. Microstructure | ★★★ | 60 min | [ ] |
+| 27 | [VWAP, TWAP, spread, déséquilibre](exercice_27_execution_benchmarks/enonce.md) | G. Microstructure | ★★ | 45 min | [ ] |
+| 28 | [Métriques de performance](exercice_28_performance_metrics/enonce.md) | H. Backtest | ★★ | 40 min | [ ] |
+| 29 | [VaR et Expected Shortfall](exercice_29_var_es/enonce.md) | H. Backtest | ★★★ | 50 min | [ ] |
+| 30 | [Croisement de moyennes mobiles](exercice_30_ma_crossover/enonce.md) | H. Backtest | ★★ | 40 min | [ ] |
+| 31 | [Coûts de transaction et turnover](exercice_31_transaction_costs/enonce.md) | H. Backtest | ★★★ | 45 min | [ ] |
+| 32 | [Pairs trading, z-score](exercice_32_pairs_trading/enonce.md) | H. Backtest | ★★★ | 60 min | [ ] |
 | 33 | Ridge / Lasso avec `TimeSeriesSplit` | I. scikit-learn | | | [ ] |
 | 34 | Classification de direction, Pipeline | I. scikit-learn | | | [ ] |
 | 35 | PCA sur rendements / courbe de taux | I. scikit-learn | | | [ ] |

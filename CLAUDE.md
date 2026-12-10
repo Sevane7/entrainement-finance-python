@@ -21,7 +21,7 @@ Banque d'exercices Python pour préparer les entretiens techniques en finance de
 - Ordre de travail : la solution de référence, puis les tests, puis le squelette.
 - **Squelette** : signatures avec type hints et docstring, corps `raise NotImplementedError`, aucune trace de solution.
 - **Tests** : déterministes (`np.random.default_rng(seed)` ou `random.Random(seed)`), avec les cas limites (vide, NaN, un seul élément, valeurs extrêmes) et des tolérances explicites (`pytest.approx`, `np.testing.assert_allclose`).
-  - Chaque test doit **appeler une fonction de l'exercice avant toute autre assertion**, pour échouer sur le squelette. C'est indispensable pour les contrôles statiques (AST anti-boucle, module interdit).
+  - Chaque test doit **appeler une fonction de l'exercice avant toute autre assertion**, pour échouer sur le squelette. C'est indispensable pour les contrôles statiques (AST anti-boucle, module interdit). Une fonction **fournie** (bandeau « Fourni », par ex. `load_csv`) ne compte pas : elle marche aussi sur le squelette.
   - Les interdictions (`bisect`, `np.cov`, boucles…) se vérifient sur l'AST (`ast.Attribute`, `ast.For`, etc.), pas par recherche de texte : une docstring qui mentionne `np.cov` ferait échouer à tort.
   - `NotImplementedError` hérite de `RuntimeError` : un test qui attend une `RuntimeError` (ou qui l'attrape) doit vérifier explicitement que ce n'est pas une `NotImplementedError`, sinon il passe sur le squelette.
   - Pour les tests statistiques (Monte Carlo, bootstrap) : vérifier la marge de la tolérance sur plusieurs seeds avant de la figer, et choisir des paramètres où une implémentation fausse plausible échoue nettement.
