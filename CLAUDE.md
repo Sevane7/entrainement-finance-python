@@ -14,6 +14,7 @@ Banque d'exercices Python pour préparer les entretiens techniques en finance de
 - Chaque dossier `exercice_NN_nom/` contient `enonce.md`, `exercice.py` (le squelette) et `test_exercice.py`. Un dossier `data/` s'y ajoute seulement si l'exercice en a besoin, avec les CSV commités et un `make_data.py` (seed fixe) ou un `download_data.py` (yfinance).
 - Les corrigés sont dans `solutions/exercice_NN_nom.py`, jamais dans le dossier de l'exercice. Le nom du fichier doit être **exactement** le nom du dossier.
 - `_loader.py` : comme chaque dossier a son `exercice.py`, les tests n'importent jamais `exercice` directement. Ils commencent par `from _loader import load_exercise` puis `ex = load_exercise(__file__)`, et appellent `ex.func(...)`. Avec `SOLUTION=1`, le loader charge `solutions/<nom_du_dossier>.py` à la place.
+- Exercices qui dépendent d'un exercice précédent (22 et 24 utilisent Black-Scholes et CRR) : les fonctions nécessaires sont **fournies déjà codées** dans `exercice.py`, sous un bandeau « Fourni : ne pas modifier », pour que chaque dossier reste autonome.
 - `pytest.ini` : `--import-mode=importlib` (plusieurs fichiers s'appellent `test_exercice.py`), `pythonpath = .` (pour importer `_loader`), et `solutions`, `data`, `.venv` sont exclus de la collecte.
 
 ## Règles pour écrire un exercice
@@ -22,6 +23,9 @@ Banque d'exercices Python pour préparer les entretiens techniques en finance de
 - **Tests** : déterministes (`np.random.default_rng(seed)` ou `random.Random(seed)`), avec les cas limites (vide, NaN, un seul élément, valeurs extrêmes) et des tolérances explicites (`pytest.approx`, `np.testing.assert_allclose`).
   - Chaque test doit **appeler une fonction de l'exercice avant toute autre assertion**, pour échouer sur le squelette. C'est indispensable pour les contrôles statiques (AST anti-boucle, module interdit).
   - Les interdictions (`bisect`, `np.cov`, boucles…) se vérifient sur l'AST (`ast.Attribute`, `ast.For`, etc.), pas par recherche de texte : une docstring qui mentionne `np.cov` ferait échouer à tort.
+  - `NotImplementedError` hérite de `RuntimeError` : un test qui attend une `RuntimeError` (ou qui l'attrape) doit vérifier explicitement que ce n'est pas une `NotImplementedError`, sinon il passe sur le squelette.
+  - Pour les tests statistiques (Monte Carlo, bootstrap) : vérifier la marge de la tolérance sur plusieurs seeds avant de la figer, et choisir des paramètres où une implémentation fausse plausible échoue nettement.
+  - Les valeurs citées en exemple dans `enonce.md` sont recalculées avec la solution de référence avant de rendre le lot.
 - **`enonce.md`** en français, sections dans cet ordre : Niveau et Temps cible, Contexte finance (2 à 3 lignes), Consigne avec signatures exactes, Contraintes (bibliothèques, complexité, tolérances), Exemples, Pistes de réflexion. Les pistes ne donnent jamais la solution. Chaque énoncé ressemble à un vrai test de banque et cache un piège ou un cas limite, que les tests vérifient.
 - Noms de fonctions en anglais ; énoncés et commentaires en français.
 - **Données** : aucun appel réseau dans `exercice.py` ni dans les tests, qui lisent uniquement des CSV de `data/`. Si yfinance échoue, générer un jeu simulé réaliste et le signaler dans `enonce.md`. Pour les exercices de nettoyage, injecter volontairement des défauts : NaN, doublons, outliers, dates non triées, fuseaux horaires mélangés, prix négatifs, jours fériés manquants. `data/` ne doit pas être ignoré par git.

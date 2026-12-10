@@ -10,6 +10,8 @@ Exercices pour préparer les entretiens et tests techniques (stage trading, stru
 5. Cocher la case du tableau. Les corrigés sont dans `solutions/` : ne les ouvrez qu'après avoir fini.
 
 > Vérification des corrigés (maintenance) : `SOLUTION=1 pytest` lance les tests sur `solutions/` au lieu des `exercice.py`.
+>
+> Données : les CSV de `data/` sont commités. `download_data.py` (yfinance) ou `make_data.py` (simulation, seed fixe) servent seulement à les régénérer ; les exercices et les tests ne font aucun appel réseau.
 
 ## Index
 
@@ -23,22 +25,22 @@ Exercices pour préparer les entretiens et tests techniques (stage trading, stru
 | 06 | [Vectorisation : rendements, corrélation](exercice_06_numpy_vectorization/enonce.md) | B. NumPy | ★★ | 30 min | [ ] |
 | 07 | [Broadcasting et indexation avancée](exercice_07_broadcasting/enonce.md) | B. NumPy | ★★ | 35 min | [ ] |
 | 08 | [Covariance, Cholesky, OLS](exercice_08_linear_algebra/enonce.md) | B. NumPy | ★★★ | 45 min | [ ] |
-| 09 | Nettoyage de données de prix | C. Pandas | | | [ ] |
-| 10 | `resample`, `rolling`, `groupby` | C. Pandas | | | [ ] |
-| 11 | `merge_asof` trades / cotations | C. Pandas | | | [ ] |
-| 12 | `pivot`, MultiIndex, `shift` | C. Pandas | | | [ ] |
-| 13 | Anniversaires, Monty Hall, ruine du joueur | D. Probabilités | | | [ ] |
-| 14 | Espérance, variance : exact vs simulation | D. Probabilités | | | [ ] |
-| 15 | Bootstrap du Sharpe ratio | D. Statistiques | | | [ ] |
-| 16 | Tests d'hypothèse (t-test, KS) | D. Statistiques | | | [ ] |
-| 17 | Estimation de π, convergence en 1/√N | E. Monte Carlo | | | [ ] |
-| 18 | Mouvement brownien géométrique | E. Monte Carlo | | | [ ] |
-| 19 | Option européenne MC + réduction de variance | E. Monte Carlo | | | [ ] |
-| 20 | Options asiatique et à barrière | E. Monte Carlo | | | [ ] |
-| 21 | Black-Scholes : prix, grecques, parité | F. Pricing | | | [ ] |
-| 22 | Volatilité implicite | F. Pricing | | | [ ] |
-| 23 | Arbre CRR européen et américain | F. Pricing | | | [ ] |
-| 24 | Convergence CRR → Black-Scholes | F. Pricing | | | [ ] |
+| 09 | [Nettoyage de données de prix](exercice_09_data_cleaning/enonce.md) | C. Pandas | ★★ | 45 min | [ ] |
+| 10 | [`resample`, `rolling`, `groupby`](exercice_10_resample_rolling/enonce.md) | C. Pandas | ★★ | 35 min | [ ] |
+| 11 | [`merge_asof` trades / cotations](exercice_11_merge_asof/enonce.md) | C. Pandas | ★★★ | 40 min | [ ] |
+| 12 | [`pivot`, MultiIndex, `shift`](exercice_12_pivot_seasonality/enonce.md) | C. Pandas | ★★ | 40 min | [ ] |
+| 13 | [Anniversaires, Monty Hall, ruine du joueur](exercice_13_classic_simulations/enonce.md) | D. Probabilités | ★★ | 45 min | [ ] |
+| 14 | [Espérance, variance : exact vs simulation](exercice_14_expectation_variance/enonce.md) | D. Probabilités | ★★ | 45 min | [ ] |
+| 15 | [Bootstrap du Sharpe ratio](exercice_15_bootstrap_sharpe/enonce.md) | D. Statistiques | ★★★ | 40 min | [ ] |
+| 16 | [Tests d'hypothèse (t-test, Welch, KS)](exercice_16_hypothesis_tests/enonce.md) | D. Statistiques | ★★★ | 45 min | [ ] |
+| 17 | [Estimation de π, convergence en 1/√N](exercice_17_monte_carlo_pi/enonce.md) | E. Monte Carlo | ★ | 30 min | [ ] |
+| 18 | [Mouvement brownien géométrique](exercice_18_gbm_paths/enonce.md) | E. Monte Carlo | ★★ | 30 min | [ ] |
+| 19 | [Option européenne MC + réduction de variance](exercice_19_mc_european/enonce.md) | E. Monte Carlo | ★★ | 40 min | [ ] |
+| 20 | [Options asiatique et à barrière](exercice_20_asian_barrier/enonce.md) | E. Monte Carlo | ★★★ | 50 min | [ ] |
+| 21 | [Black-Scholes : prix, grecques, parité](exercice_21_black_scholes/enonce.md) | F. Pricing | ★★ | 40 min | [ ] |
+| 22 | [Volatilité implicite](exercice_22_implied_vol/enonce.md) | F. Pricing | ★★★ | 45 min | [ ] |
+| 23 | [Arbre CRR européen et américain](exercice_23_crr_tree/enonce.md) | F. Pricing | ★★★ | 45 min | [ ] |
+| 24 | [Convergence CRR → Black-Scholes](exercice_24_crr_convergence/enonce.md) | F. Pricing | ★★★ | 40 min | [ ] |
 | 25 | Delta-hedging simulé | F. Pricing | | | [ ] |
 | 26 | Carnet d'ordres et moteur d'appariement | G. Microstructure | | | [ ] |
 | 27 | VWAP, TWAP, spread, déséquilibre | G. Microstructure | | | [ ] |
